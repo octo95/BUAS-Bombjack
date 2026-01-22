@@ -1,0 +1,220 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="game\managers\BombManager.cpp">
+      <Filter>game\managers</Filter>
+    </ClCompile>
+    <ClCompile Include="game\managers\CollisionManager.cpp">
+      <Filter>game\managers</Filter>
+    </ClCompile>
+    <ClCompile Include="game\managers\TileManager.cpp">
+      <Filter>game\managers</Filter>
+    </ClCompile>
+    <ClCompile Include="game\entities\Entity.cpp">
+      <Filter>game\entities</Filter>
+    </ClCompile>
+    <ClCompile Include="game\debug\Debug.cpp">
+      <Filter>game\debug</Filter>
+    </ClCompile>
+    <ClCompile Include="game\main\Game.cpp">
+      <Filter>game\main</Filter>
+    </ClCompile>
+    <ClCompile Include="game\map\Tile.cpp">
+      <Filter>game\map</Filter>
+    </ClCompile>
+    <ClCompile Include="game\map\Level.cpp">
+      <Filter>game\map</Filter>
+    </ClCompile>
+    <ClCompile Include="game\entities\Player.cpp">
+      <Filter>game\entities</Filter>
+    </ClCompile>
+    <ClCompile Include="template\opencl.cpp">
+      <Filter>template</Filter>
+    </ClCompile>
+    <ClCompile Include="template\opengl.cpp">
+      <Filter>template</Filter>
+    </ClCompile>
+    <ClCompile Include="template\scene.cpp">
+      <Filter>template</Filter>
+    </ClCompile>
+    <ClCompile Include="template\sprite.cpp">
+      <Filter>template</Filter>
+    </ClCompile>
+    <ClCompile Include="template\surface.cpp">
+      <Filter>template</Filter>
+    </ClCompile>
+    <ClCompile Include="template\template.cpp">
+      <Filter>template</Filter>
+    </ClCompile>
+    <ClCompile Include="template\tmpl8math.cpp">
+      <Filter>template</Filter>
+    </ClCompile>
+    <ClCompile Include="game\managers\AI_Manager.cpp">
+      <Filter>game\managers</Filter>
+    </ClCompile>
+    <ClCompile Include="game\entities\ais\AI_Mummy.cpp">
+      <Filter>game\entities\ais</Filter>
+    </ClCompile>
+    <ClCompile Include="game\entities\Bomb.cpp">
+      <Filter>game\entities</Filter>
+    </ClCompile>
+    <ClCompile Include="game\entities\ais\AI_Bird.cpp">
+      <Filter>game\entities\ais</Filter>
+    </ClCompile>
+    <ClCompile Include="game\ui\UI.cpp">
+      <Filter>game\ui</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="game\managers\BombManager.h">
+      <Filter>game\managers</Filter>
+    </ClInclude>
+    <ClInclude Include="game\managers\CollisionManager.h">
+      <Filter>game\managers</Filter>
+    </ClInclude>
+    <ClInclude Include="game\managers\TileManager.h">
+      <Filter>game\managers</Filter>
+    </ClInclude>
+    <ClInclude Include="game\entities\Bomb.h">
+      <Filter>game\entities</Filter>
+    </ClInclude>
+    <ClInclude Include="game\entities\Entity.h">
+      <Filter>game\entities</Filter>
+    </ClInclude>
+    <ClInclude Include="game\debug\Debug.h">
+      <Filter>game\debug</Filter>
+    </ClInclude>
+    <ClInclude Include="game\main\Game.h">
+      <Filter>game\main</Filter>
+    </ClInclude>
+    <ClInclude Include="game\map\Tile.h">
+      <Filter>game\map</Filter>
+    </ClInclude>
+    <ClInclude Include="game\map\Level.h">
+      <Filter>game\map</Filter>
+    </ClInclude>
+    <ClInclude Include="game\entities\Player.h">
+      <Filter>game\entities</Filter>
+    </ClInclude>
+    <ClInclude Include="template\common.h">
+      <Filter>template</Filter>
+    </ClInclude>
+    <ClInclude Include="template\opencl.h">
+      <Filter>template</Filter>
+    </ClInclude>
+    <ClInclude Include="template\opengl.h">
+      <Filter>template</Filter>
+    </ClInclude>
+    <ClInclude Include="template\precomp.h">
+      <Filter>template</Filter>
+    </ClInclude>
+    <ClInclude Include="template\scene.h">
+      <Filter>template</Filter>
+    </ClInclude>
+    <ClInclude Include="template\sprite.h">
+      <Filter>template</Filter>
+    </ClInclude>
+    <ClInclude Include="template\surface.h">
+      <Filter>template</Filter>
+    </ClInclude>
+    <ClInclude Include="template\tmpl8math.h">
+      <Filter>template</Filter>
+    </ClInclude>
+    <ClInclude Include="cl\tools.cl">
+      <Filter>template</Filter>
+    </ClInclude>
+    <ClInclude Include="game\managers\AI_Manager.h">
+      <Filter>game\managers</Filter>
+    </ClInclude>
+    <ClInclude Include="game\entities\ais\AI_Mummy.h">
+      <Filter>game\entities\ais</Filter>
+    </ClInclude>
+    <ClInclude Include="game\Util.h">
+      <Filter>game</Filter>
+    </ClInclude>
+    <ClInclude Include="game\entities\ais\AI_Bird.h">
+      <Filter>game\entities\ais</Filter>
+    </ClInclude>
+    <ClInclude Include="game\ui\UI.h">
+      <Filter>game\ui</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="assets\map\img_bg_map0.png">
+      <Filter>assets\map</Filter>
+    </Image>
+    <Image Include="assets\map\img_bg_map1.png">
+      <Filter>assets\map</Filter>
+    </Image>
+    <Image Include="assets\map\img_bg_map2.png">
+      <Filter>assets\map</Filter>
+    </Image>
+    <Image Include="assets\map\img_bg_map3.png">
+      <Filter>assets\map</Filter>
+    </Image>
+    <Image Include="assets\map\img_bg_map4.png">
+      <Filter>assets\map</Filter>
+    </Image>
+    <Image Include="assets\map\img_tileset.png">
+      <Filter>assets\map</Filter>
+    </Image>
+    <Image Include="assets\objects\img_bomb.png">
+      <Filter>assets\objects</Filter>
+    </Image>
+    <Image Include="assets\player\img_bombjack.png">
+      <Filter>assets\player</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="cl\kernels.cl">
+      <Filter>template</Filter>
+    </None>
+    <None Include="template\LICENSE">
+      <Filter>template</Filter>
+    </None>
+    <None Include="README.md">
+      <Filter>template</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="game">
+      <UniqueIdentifier>{2653772c-950f-4be3-a6b4-63e73d792f82}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="game\debug">
+      <UniqueIdentifier>{b6d87354-5ded-4725-abdf-7595648b1fff}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="game\entities">
+      <UniqueIdentifier>{91f98880-d8f6-4def-b1c5-be067f88a91e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="game\managers">
+      <UniqueIdentifier>{367cb299-d72c-40ff-88b9-23c794588b98}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="game\main">
+      <UniqueIdentifier>{12f8b9d7-9a73-4ddf-80f0-c8e02fe2a7bc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="game\map">
+      <UniqueIdentifier>{ba3e436c-4be1-4a7e-9cd9-303b80f2a39d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="assets">
+      <UniqueIdentifier>{e1faa50a-6a12-435b-b87b-3b4619224d92}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="assets\map">
+      <UniqueIdentifier>{7dcca721-0e83-42b6-9f44-660070af7576}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="assets\objects">
+      <UniqueIdentifier>{f8b5657f-941d-406d-8055-ef98d5724d72}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="assets\player">
+      <UniqueIdentifier>{eefedc21-05ee-4fca-bd90-2960c1ceb53f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="template">
+      <UniqueIdentifier>{84c3cb59-fd4f-4f4a-ad7e-66b16064d289}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="game\entities\ais">
+      <UniqueIdentifier>{d1c16c8c-f964-4d97-89cf-9c032c64afc7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="game\ui">
+      <UniqueIdentifier>{65587450-dbf1-46b8-98f8-c3b9cbc8d2f6}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
